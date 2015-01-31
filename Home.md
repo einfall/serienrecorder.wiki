@@ -9,5 +9,5 @@ Es werden genaue Folgen-Informationen abgerufen, so können diese in den Timer u
 
 Wird eine Serie also nicht erkannt oder aufgenommen, immer erst bei Wunschliste nachschauen ob diese Kriterien erfüllt wurden. 
 
-
+![Beispiel einer Seite von wuschliste.de](images/SR_Wunschliste_de.png) 
 
