@@ -23,13 +23,13 @@ Das Plug-In wird ständig weiterentwickelt, die angepassten Programmdateien werd
 
 Unten rechts findet man den Knopf „Download ZIP“ damit wird der komplette Sourcecode des Plug-In's als ZIP auf den Computer geladen – über FTP können dann die entsprechenden Dateien auf dem Receiver ausgetauscht werden. Die Dateien sind nach der Installation in folgendem Verzeichnis auf dem Receiver zu finden:
 
-    /usr/lib/enigma2/python/Plugins/Extensions/serienrecorder
+`/usr/lib/enigma2/python/Plugins/Extensions/serienrecorder`
 
 **WICHTIG:**
 
 Das Herzstück des Plug-In's ist eine SQLite3-Datenbank (siehe Kapitel A.1). Bei manchen Images ist SQLite3 nicht standardmäßig installiert, und muß deshalb nachinstalliert werden. Das funktioniert z.B. via TelNet mit dem Befehl:
 
-    opkg install python-sqlite3
+`opkg install python-sqlite3`
 
 Für die vollständige Funktionalität des SerienRecorders sind außerdem folgende Plug-Ins nötig:
 * EPG-Translator von @Kashmir: zum Ansehen von YouTube-Trailern
@@ -37,3 +37,14 @@ Für die vollständige Funktionalität des SerienRecorders sind außerdem folgen
 * VPS: zur Berücksichtigung der VPS-Zeiten bei der Erstellung der Timer
 * Opera Webbrowser: zum Ansehen dieser Anleitung
 * EPGRefresh: Um einen automatischen Suchlauf nach einer Aktualisierung des EPGs durchzuführen (benötigt mindestens die EPGRefresh Version 2.1.1)
+
+## Der erste Start
+Beim ersten Start des SerienRecorder werden die Daten von Wunschliste eingelesen, was je nach Internetverbindung etwas dauern kann. Gestartet wird beim ersten mal mit allen aktuellen internationalen Serien vom heutigen Tag, auf allen Sendern. Möchte man auch noch die folgenden Tage sehen, kann man mit Hilfe der Channel+/Channel- Tasten die Tage vor oder zurück blättern. Je nachdem wie schnell die Internetverbindung bzw. der Receiver ist kann das Abrufen einige Sekunden dauern.
+
+Das ganze sieht dann so aus: 
+![SerienPlaner (Haupt)-Ansicht](https://raw.githubusercontent.com/wiki/einfall/serienrecorder/images/SR_Erster_Start.png)
+Am unteren Bildschirmrand werden immer die Funktionen angezeigt, die im aktuellen Kontext möglich sind, und mit welcher Taste der Fernbedienung sie aufgerufen werden können. Da es recht viele Optionen gibt, wechselt die Anzeige nach ein paar Sekunden. Mit den Pfeiltasten kann man durch die Liste blättern, zeilenweise (Pfeil hoch/runter) oder seitenweise (Pfeil links/rechts).
+
+Bevor man mit dem SR arbeiten und aufnehmen kann, müssen erst die Sender zugeordnet werden (s. auch Kapitel 3). Dazu gehen wir mit der <span style="Color:green">grünen</span> Taste auf Sender zuordnen und sehen folgendes Bild:
+
+![Sender-Zuordnung](https://raw.githubusercontent.com/wiki/einfall/serienrecorder/images/SR_Sender_Zuordnung.png)
