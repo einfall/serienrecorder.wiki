@@ -9,5 +9,30 @@ Es werden genaue Folgen-Informationen abgerufen, so können diese in den Timer u
 
 Wird eine Serie also nicht erkannt oder aufgenommen, immer erst bei Wunschliste nachschauen ob diese Kriterien erfüllt wurden. 
 
-![Beispiel einer Seite von wuschliste.de](images/SR_Wunschliste_de.png) 
+![Beispiel einer Seite von Wunschliste.de](https://raw.githubusercontent.com/wiki/einfall/serienrecorder/images/SR_Wunschliste_de.png)
 
+## Installation
+Das Plug-In kann über den Feed installiert werden oder manuell über ein ipkg. Die aktuelle Release Version ist immer im github unter Releases zu finden: [https://github.com/einfall/serienrecorder/releases](https://github.com/einfall/serienrecorder/releases).
+Im [VU+ Support Forum](http://www.vuplus-support.org) gibt einen Support Threads: [http://www.vuplus-support.org/wbb3/index.php?page=Thread&threadID=60724&pageNo=1](http://www.vuplus-support.org/wbb3/index.php?page=Thread&threadID=60724&pageNo=1)
+Unter folgender Adresse findet man ein How-To wie man ein IPKG manuell installiert: [http://www.dream-multimedia-tv.de/download/HowTo-Plugins-installieren.pdf](http://www.dream-multimedia-tv.de/download/HowTo-Plugins-installieren.pdf)
+
+Nach der Installation ist das SerienRecorder Plug-In unter „Erweiterungen“ zu finden.
+Das Plug-In wird ständig weiterentwickelt, die angepassten Programmdateien werden zum Testen öffentlich zugänglich gemacht, bis dann irgendwann daraus die nächste Release Version entsteht. Wer die neuesten Funktionen testen möchte kann sich die aktuelle Beta-Version des Plug-Ins laden. Es muss an dieser Stelle darauf hingewiesen werden, dass eine Beta-Version eine Testversion ist und u.U. in manchen Situationen zu Abstürzen oder ungewünschtem Verhalten führen kann, sie wird also auf eigene Gefahr benutzt.
+
+[https://github.com/einfall/serienrecorder](https://github.com/einfall/serienrecorder)
+
+Unten rechts findet man den Knopf „Download ZIP“ damit wird der komplette Sourcecode des Plug-In's als ZIP auf den Computer geladen – über FTP können dann die entsprechenden Dateien auf dem Receiver ausgetauscht werden. Die Dateien sind nach der Installation in folgendem Verzeichnis auf dem Receiver zu finden:
+
+    /usr/lib/enigma2/python/Plugins/Extensions/serienrecorder
+
+**WICHTIG:**
+
+Das Herzstück des Plug-In's ist eine SQLite3-Datenbank (siehe Kapitel A.1). Bei manchen Images ist SQLite3 nicht standardmäßig installiert, und muß deshalb nachinstalliert werden. Das funktioniert z.B. via TelNet mit dem Befehl:
+    opkg install python-sqlite3
+
+Für die vollständige Funktionalität des SerienRecorders sind außerdem folgende Plug-Ins nötig:
+* EPG-Translator von @Kashmir: zum Ansehen von YouTube-Trailern
+* Wikipedia von @Kashmir: sucht auf Wikipedia nach Informationen zur Serie
+* VPS: zur Berücksichtigung der VPS-Zeiten bei der Erstellung der Timer
+* Opera Webbrowser: zum Ansehen dieser Anleitung
+* EPGRefresh: Um einen automatischen Suchlauf nach einer Aktualisierung des EPGs durchzuführen (benötigt mindestens die EPGRefresh Version 2.1.1)
