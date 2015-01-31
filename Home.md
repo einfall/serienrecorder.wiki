@@ -28,6 +28,7 @@ Unten rechts findet man den Knopf „Download ZIP“ damit wird der komplette So
 **WICHTIG:**
 
 Das Herzstück des Plug-In's ist eine SQLite3-Datenbank (siehe Kapitel A.1). Bei manchen Images ist SQLite3 nicht standardmäßig installiert, und muß deshalb nachinstalliert werden. Das funktioniert z.B. via TelNet mit dem Befehl:
+
     opkg install python-sqlite3
 
 Für die vollständige Funktionalität des SerienRecorders sind außerdem folgende Plug-Ins nötig:
