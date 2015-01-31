@@ -9,7 +9,7 @@ Es werden genaue Folgen-Informationen abgerufen, so können diese in den Timer u
 
 Wird eine Serie also nicht erkannt oder aufgenommen, immer erst bei Wunschliste nachschauen ob diese Kriterien erfüllt wurden. 
 
-![Beispiel einer Seite von Wunschliste.de](https://raw.githubusercontent.com/wiki/einfall/serienrecorder/images/SR_Wunschliste_de.png)
+![Beispiel einer Seite von Wunschliste.de](https://raw.githubusercontent.com/wiki/einfall/serienrecorder/images/SR_Wunschliste_de.png)</center>
 
 ### 1.1 Installation
 Das Plug-In kann über den Feed installiert werden oder manuell über ein ipkg. Die aktuelle Release Version ist immer im github unter Releases zu finden: [https://github.com/einfall/serienrecorder/releases](https://github.com/einfall/serienrecorder/releases).
