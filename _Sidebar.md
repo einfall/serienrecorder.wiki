@@ -1,0 +1,1 @@
+[Installation](https://github.com/einfall/serienrecorder/wiki#installation)
