@@ -1,5 +1,5 @@
 # SerienRecorder Anleitung
-## Einleitung
+## 1 Einleitung
 Das SerienRecorder Plug-In erleichtert das Aufnehmen von Serien, indem für ausgewählte Serien automatisch Timer angelegt werden. Dabei überwacht das SerienRecorder Plug-In ob eine Folge bereits aufgenommen wurde oder nicht, sodass es zu keinen Mehrfachaufnahmen kommt.
 
 Der Benutzer kann sog. Serien Marker von den Serien anlegen, die vom SerienRecorder überwacht werden sollen. Für jeden Serien Marker kann konfiguriert werden welche Staffeln in die Überwachung einbezogen werden.
@@ -11,7 +11,7 @@ Wird eine Serie also nicht erkannt oder aufgenommen, immer erst bei Wunschliste 
 
 ![Beispiel einer Seite von Wunschliste.de](https://raw.githubusercontent.com/wiki/einfall/serienrecorder/images/SR_Wunschliste_de.png)
 
-### Installation
+### 1.1 Installation
 Das Plug-In kann über den Feed installiert werden oder manuell über ein ipkg. Die aktuelle Release Version ist immer im github unter Releases zu finden: [https://github.com/einfall/serienrecorder/releases](https://github.com/einfall/serienrecorder/releases).
 Im [VU+ Support Forum](http://www.vuplus-support.org) gibt einen Support Threads: [http://www.vuplus-support.org/wbb3/index.php?page=Thread&threadID=60724&pageNo=1](http://www.vuplus-support.org/wbb3/index.php?page=Thread&threadID=60724&pageNo=1)
 Unter folgender Adresse findet man ein How-To wie man ein IPKG manuell installiert: [http://www.dream-multimedia-tv.de/download/HowTo-Plugins-installieren.pdf](http://www.dream-multimedia-tv.de/download/HowTo-Plugins-installieren.pdf)
@@ -38,7 +38,7 @@ Für die vollständige Funktionalität des SerienRecorders sind außerdem folgen
 * Opera Webbrowser: zum Ansehen dieser Anleitung
 * EPGRefresh: Um einen automatischen Suchlauf nach einer Aktualisierung des EPGs durchzuführen (benötigt mindestens die EPGRefresh Version 2.1.1)
 
-### Der erste Start
+### 1.2 Der erste Start
 Beim ersten Start des SerienRecorder werden die Daten von Wunschliste eingelesen, was je nach Internetverbindung etwas dauern kann. Gestartet wird beim ersten mal mit allen aktuellen internationalen Serien vom heutigen Tag, auf allen Sendern. Möchte man auch noch die folgenden Tage sehen, kann man mit Hilfe der Channel+/Channel- Tasten die Tage vor oder zurück blättern. Je nachdem wie schnell die Internetverbindung bzw. der Receiver ist kann das Abrufen einige Sekunden dauern.
 
 Das ganze sieht dann so aus: 
