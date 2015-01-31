@@ -48,3 +48,4 @@ Am unteren Bildschirmrand werden immer die Funktionen angezeigt, die im aktuelle
 Bevor man mit dem SR arbeiten und aufnehmen kann, müssen erst die Sender zugeordnet werden (s. auch Kapitel 3). Dazu gehen wir mit der <span style="Color:green">grünen</span> Taste auf Sender zuordnen und sehen folgendes Bild:
 
 ![Sender-Zuordnung](https://raw.githubusercontent.com/wiki/einfall/serienrecorder/images/SR_Sender_Zuordnung.png)
+Hier können wir jetzt mit der roten Taste Sender aktivieren oder deaktivieren. Sollte in der Spalte STB-Channel kein Sender angezeigt werden, so muss dieser noch mit der OK Taste manuell aus unserer Senderliste hinzugefügt werden. In der Spalte alt.STB-Channel kann noch ein zusätzlicher alternativer Sender zum Aufnehmen gewählt werden, z.B. zum Sender SIX HD noch alternativ die SD Version.
